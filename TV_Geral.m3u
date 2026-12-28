@@ -1,0 +1,951 @@
+#EXTM3U x-tvg-url="https://www.open-epg.com/generate/p3GKVYurw8.xml"
+# ============================== FRANCE ==========================================
+#EXTINF:-1 tvg-id="TF1.fr",TF1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France2.fr",France 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France3.fr",France 3
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France4.fr",France 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France5.fr",France 5
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="M6.fr",M6
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Arte.fr",arte
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="LCPANPS.fr",LCP
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="W9.fr",W9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TMC.fr",TMC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TFX.fr",TFX
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Gulli.fr",Gulli
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BFMTV.fr",BFM TV
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CNews.fr",CNews
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="LCI.fr",LCI
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FranceInfo.fr",Franceinfo:
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CStar.fr",CStar
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="T18.fr",T18
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="NOVO19.fr",NOVO19
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr",TF1 Séries Films
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="LEquipe.fr",L'Équipe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="6ter.fr",6ter
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RMCSTORY.fr",RMC Story
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RMCDecouverte.fr",RMC Découverte
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RMCLife.fr",RMC Life
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalPlus.fr",Canal+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport360.fr",Canal+ Sport 360
+https://
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr",Canal+ Foot
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport.fr",Canal+ Sport
+https://
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr",Canal+ Box Office
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusGrandEcran.fr",Canal+ Grand Écran
+https://
+#EXTINF:-1 tvg-id="CanalPlusCinema.fr",Canal+ Cinéma(s)
+https://
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr",Canal+ Docs
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusKids.fr",Canal+ Kids
+https://
+#EXTINF:-1 tvg-id="OCS.fr",OCS
+https://
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr",Ciné+ Frisson
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr",Ciné+ Émotion
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusFamily.fr",Ciné+ Family
+https://
+#EXTINF:-1 tvg-id="CinePlusFestival.ch",Ciné+ Festival
+https://
+#EXTINF:-1 tvg-id="CinePlusClassic.fr",Ciné+ Classic
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+#EXTINF:-1 tvg-id="Action.fr",Action
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr",TCM Cinéma
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-id="POLARPlus.fr",POLAR+
+https://
+#EXTINF:-1 tvg-id="SerieClub.fr",Série Club
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RTL9.fr",RTL9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="AB1.fr",AB1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TvBreizh.fr",TV Breizh
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Syfy.fr@HD",SciFi
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSPORTS1.fr",beIn SPORTS 1
+https://
+#EXTINF:-1 tvg-id="beINSPORTS2.fr",beIn SPORTS 2
+https://
+#EXTINF:-1 tvg-id="beINSPORTS3.fr",beIn SPORTS 3
+https://
+#EXTINF:-1 tvg-id="Eurosport1.fr",Eurosport 1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.fr",Eurosport 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RMCSport1.fr",RMC Sport 1
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="RMCSport2.fr",RMC Sport 2
+https://
+#EXTINF:-1 tvg-id="GolfPlus.fr",Golf+
+https://
+#EXTINF:-1 tvg-id="Automoto.fr",Automoto
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CHEVALTV.fr",Cheval TV
+https://
+#EXTINF:-1 tvg-id="InfoSportPlus.fr",INFOSPORT+
+https://
+#EXTINF:-1 tvg-id="Equidia.fr",Equidia
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
+#EXTINF:-1 tvg-id="SportEnFrance.fr",Sport en France
+https://
+#EXTINF:-1 tvg-id="AfterFootTV.fr",After Foot TV
+https://
+#EXTINF:-1 tvg-id="PlanetePlus.fr",Planète+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr",Planète+ Crime
+http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusAventure.fr",Planète+ Aventure
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
+#EXTINF:-1 tvg-id="CrimeDistrict.fr",Crime District
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MuseumTV.fr",Museum TV
+https://
+#EXTINF:-1 tvg-id="LoveNature.ca",Love Nature
+https://
+#EXTINF:-1 tvg-id="TouteLHistoire.fr",Toute L'Histoire
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr",Discovery Channel
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryInvestigation.fr",Discovery Investigation
+https://
+#EXTINF:-1 tvg-id="DOGAndCATTV.re",Dog & Cat TV
+https://
+#EXTINF:-1 tvg-id="Seasons.fr",Seasons
+https://
+#EXTINF:-1 tvg-id="ChasseEtPeche.fr",Chasse & Pêche
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Animaux.fr@SD",Animaux
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Animaux.fr@SD",Animaux
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="UshuaiaTV.fr",Ushuaia TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Trek.fr",Trek
+https://
+#EXTINF:-1 tvg-id="TVMonaco.fr",TV Monaco
+https://
+#EXTINF:-1 tvg-id="LeFigaroTV.fr",Le Figaro TV
+https://
+#EXTINF:-1 tvg-id="8MontBlanc.fr",8 Mont Blanc
+https://
+#EXTINF:-1 tvg-id="Mieux.re",Mieux
+https://
+#EXTINF:-1 tvg-id="PiwiPlus.fr",Piwi+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTINF:-1 tvg-id="NickelodeonJunior.fr",Nickelodeon Junior
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TIJI.fr",Tiji
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.fr",Cartoonito
+https://
+#EXTINF:-1 tvg-id="Boomerang.fr",Boomerang
+http://41.205.93.154/BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="TeleToonPlus.fr",Télétoon+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1 tvg-id="TeleToonPlus1.fr",Télétoon+1
+https://
+#EXTINF:-1 tvg-id="CartoonNetwork.fr",Cartoon Network
+https://
+#EXTINF:-1 tvg-id="NickelodeonFR.be",Nickelodeon
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="NickelodeoPlus1.fr",Nickelodeon+1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalJ.fr",Canal J
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
+#EXTINF:-1 tvg-id="NickToons.fr",NickToons
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Mangas.fr",Mangas
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ComediePlus.fr",Comédie+
+https://
+#EXTINF:-1 tvg-id="ParisPremiere.fr",Paris Première
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Teva.fr",Téva
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TLC.fr",TLC
+https://
+#EXTINF:-1 tvg-id="TV5MondeFBS.ch",TV5Monde FBS
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TV5MONDEEUROPE.ch",TV5 Monde Europe
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
+#EXTINF:-1 tvg-id="TV5MONDEChefs.fr",TV5MONDE Chefs
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+#EXTINF:-1 tvg-id="LaChaineMeteo.fr",La Chaîne Météo
+https://
+#EXTINF:-1 tvg-id="CNEWSPRIME.ci",CNews Prime
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
+#EXTINF:-1 tvg-id="EUROPE1TV.re",Europe 1 TV
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
+#EXTINF:-1 tvg-id="France24.fr",France 24
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="Euronews.fr",Euronews
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+#EXTINF:-1 tvg-id="BBCWorldNews.fr",BBC News
+https://
+#EXTINF:-1 tvg-id="CNN.fr",CNN
+https://
+#EXTINF:-1 tvg-id="BFMBusiness.fr",BFM Business
+https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="Bloomberg.fr",Bloomberg
+https://
+#EXTINF:-1 tvg-id="CNBCEurope.fr",CNBC
+https://
+#EXTINF:-1 tvg-id="i24news.fr",i24news
+https://
+#EXTINF:-1 tvg-id="MTV.fr",MTV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.fr",Comedy Central
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MGGTV.fr",MGG TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.fr",Warner TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#EXTINF:-1 tvg-id="EUROPE2POPTV.fr",Europe 2 Pop TV
+https://
+#EXTINF:-1 tvg-id="M6Music.fr",M6 Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="NRJHits.fr",NRJ Hits
+https://test.946985.filegear-sg.me/proxy/a23981548880f405
+#EXTINF:-1 tvg-id="MCMTop.ch",MCM Top
+http://185.228.163.146:8000/play/a00g/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr",Trace Urban
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="RFMTV.fr",RFM TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTINF:-1 tvg-id="MelodyTV.lu",Melody
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Mezzo.fr",Mezzo
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
+#EXTINF:-1 tvg-id="MezzoLive.fr",Mezzo Live
+https://
+#EXTINF:-1 tvg-id="BFM2",BFM2
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3
+#EXTINF:-1 tvg-id="BFMLyon.fr",BFM Lyon
+https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="BFMMARSEILLEPROVENCE.fr",BFM Marseille
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="France3CotedAzur.fr",France 3 Côte d'Azur
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8
+
+# ============================ SUISSE (FR) =======================================
+#EXTINF:-1 tvg-id="RTS1.ch",RTS 1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RTS2.ch",RTS 2
+https://
+#EXTINF:-1 tvg-id="RTSInfo.ch",RTS Info
+https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8
+
+# ============================= PORTUGAL =========================================
+#EXTINF:-1 tvg-id="RTP1.pt",RTP 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTP2.pt",RTP 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SIC.pt",SIC
+https://
+#EXTINF:-1 tvg-id="TVI.pt",TVI
+http://50.7.120.34:8080/TVI/index.m3u8
+#EXTINF:-1 tvg-id="SICNoticias.es",SIC Notícias
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
+https://sicnot.live.impresa.pt/sicnot.m3u8
+#EXTINF:-1 tvg-id="RTPNoticias.pt",RTP Notícias
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CNNPortugal.pt",CNN Portugal
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
+#EXTINF:-1 tvg-id="CMTV.pt",CMTV
+https://
+#EXTINF:-1 tvg-id="NewsNow.pt",News Now
+https://
+#EXTINF:-1 tvg-id="Globo.pt",Globo
+https://
+#EXTINF:-1 tvg-id="Canal11.pt",Canal 11
+https://
+#EXTINF:-1 tvg-id="VPlusTVI.pt",V+ TVI
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
+#EXTINF:-1 tvg-id="SICMulher.pt",SIC Mulher
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://zntx.dyndns.org:8085/hls/sicm.m3u8
+#EXTINF:-1 tvg-id="SICNovelas.pt",SIC Novelas
+https://
+#EXTINF:-1 tvg-id="Veja.pt",Veja
+https://
+#EXTINF:-1 tvg-id="SportTVplus.pt",Sport TV+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://znty.dyndns.org:5010/hls/sportv+.m3u8
+#EXTINF:-1 tvg-id="SportTV1.pt",Sport TV 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://znty.dyndns.org:5010/hls/stv1.m3u8
+#EXTINF:-1 tvg-id="SportTV2.pt",Sport TV 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://znty.dyndns.org:5010/hls/stv2.m3u8
+#EXTINF:-1 tvg-id="SportTV3.pt",Sport TV 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="SportTV4.pt",Sport TV 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://znty.dyndns.org:5010/hls/stv2.m3u8
+http://znty.dyndns.org:5010/hls/stv2.m3u8
+#EXTINF:-1 tvg-id="SportTV5.pt",Sport TV 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://znty.dyndns.org:5010/hls/stv5.m3u8
+#EXTINF:-1 tvg-id="SportTV6.pt",Sport TV 6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://zntx.dyndns.org:8085/hls/stv6.m3u8
+#EXTINF:-1 tvg-id="SportTV7.pt",Sport TV 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://zntx.dyndns.org:8085/hls/stv7.m3u8
+#EXTINF:-1 tvg-id="DAZN1.pt",DAZN 1
+https://
+#EXTINF:-1 tvg-id="DAZN2.pt",DAZN 2
+https://
+#EXTINF:-1 tvg-id="DAZN3.pt",DAZN 3
+https://
+#EXTINF:-1 tvg-id="DAZN4.pt",DAZN 4
+https://
+#EXTINF:-1 tvg-id="DAZN5.pt",DAZN 5
+https://
+#EXTINF:-1 tvg-id="ABolaTV.pt",A Bola TV
+https://
+#EXTINF:-1 tvg-id="PortoCanal.pt",Porto Canal
+https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SportingTV.pt",Sporting TV
+https://
+#EXTINF:-1 tvg-id="WSport.pt",W-Sport
+https://
+#EXTINF:-1 tvg-id="Eurosport1.pt",Eurosport 1
+http://185.228.163.146:8000/play/a03z/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.pt",Eurosport 2
+http://185.228.163.146:8000/play/a048/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.pt",Disney Channel
+http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.pt",Cartoon Network
+https://
+#EXTINF:-1 tvg-id="PandaKids.pt",Panda Kids
+https://
+#EXTINF:-1 tvg-id="SICK.pt",SIC K
+https://
+#EXTINF:-1 tvg-id="Nickelodeon.pt",Nicklodeon
+https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
+#EXTINF:-1 tvg-id="DisneyJunior.pt",Disney Junior
+https://
+#EXTINF:-1 tvg-id="CanalPanda.pt",Canal Panda
+https://
+#EXTINF:-1 tvg-id="Cartoonito.pt",Cartoonito
+https://
+#EXTINF:-1 tvg-id="NickJr.pt",Nick Jr
+https://
+#EXTINF:-1 tvg-id="BabyTV.pt",Baby TV
+https://
+#EXTINF:-1 tvg-id="LollyKids.pt",Lolly Kids
+https://
+#EXTINF:-1 tvg-id="TVCineAction.pt",TVCine Action
+https://
+#EXTINF:-1 tvg-id="TVCineEdition.pt",TVCine Edition
+https://
+#EXTINF:-1 tvg-id="TVCineEmotion.pt",TVCine Emotion
+https://
+#EXTINF:-1 tvg-id="TVCineTop.pt",TVCine Top
+https://
+#EXTINF:-1 tvg-id="Cinemundo.pt",Cinemundo
+https://
+#EXTINF:-1 tvg-id="Hollywood.pt",Hollywood
+https://
+#EXTINF:-1 tvg-id="StarMovies.pt",Star Movies
+https://
+#EXTINF:-1 tvg-id="AMC.pt",AMC
+https://
+#EXTINF:-1 tvg-id="AXNMovies.pt",AXN Movies
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:-1 tvg-id="StarChannel.pt",Star Channel
+http://
+#EXTINF:-1 tvg-id="StarLife.pt",Star Life
+http://
+#EXTINF:-1 tvg-id="StarCrime.pt",Star Crime
+http://
+#EXTINF:-1 tvg-id="StarComedy.pt@SD",Star Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://znty.dyndns.org:5010/hls/foxcomedy.m3u8
+#EXTINF:-1 tvg-id="AXN.pt",AXN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://50.7.120.34:8080/AXN/index.m3u8
+#EXTINF:-1 tvg-id="AXNWhite.pt",AXN White
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://50.7.120.34:8080/AXN_White/index.m3u8
+#EXTINF:-1 tvg-id="Syfy.pt",Syfy
+http://
+#EXTINF:-1 tvg-id="Discovery.pt",Discovery
+http://
+#EXTINF:-1 tvg-id="CanalHistoria.pt",História
+http://
+#EXTINF:-1 tvg-id="Odisseia.pt",Odisseia
+http://
+#EXTINF:-1 tvg-id="NationalGeographic.pt",National Geographic
+http://
+#EXTINF:-1 tvg-id="NationalGeographicWILD.pt",National Geographic Wild
+http://
+#EXTINF:-1 tvg-id="TVIFiccao.pt",TVI Ficção
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
+#EXTINF:-1 tvg-id="TVIReality.pt",TVI Reality
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
+#EXTINF:-1 tvg-id="RTPMemoria.pt",RTP Memória
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalQ.pt",Canal Q
+http://
+#EXTINF:-1 tvg-id="SICRadical.pt",SIC Radical
+http://
+#EXTINF:-1 tvg-id="MTVPortugal.pt",MTV Portugal
+http://
+#EXTINF:-1 tvg-id="AMCBreak.pt",AMC Break
+http://
+#EXTINF:-1 tvg-id="FuelTV.pt",Fuel TV
+http://
+#EXTINF:-1 tvg-id="Gametoon.pt",Gametoon
+http://
+#EXTINF:-1 tvg-id="AMCCrime.pt",AMC Crime
+http://
+#EXTINF:-1 tvg-id="IDInvestigationDiscovery.pt",Investigation Discovery
+http://
+#EXTINF:-1 tvg-id="TLC.pt",TLC
+http://
+#EXTINF:-1 tvg-id="SICCaras.pt",SIC Caras
+http://
+#EXTINF:-1 tvg-id="EEntertainment.pt",E! Entertainment
+http://
+#EXTINF:-1 tvg-id="24Kitchen.pt",24Kitchen
+http://
+#EXTINF:-1 tvg-id="TravelChannel.pt",Travel Channel
+http://
+#EXTINF:-1 tvg-id="Splus.pt",S+
+http://
+#EXTINF:-1 tvg-id="TraceUrban.pt",Trace Urban
+http://
+#EXTINF:-1 tvg-id="MCMPops.pt",MCM Pop
+http://
+#EXTINF:-1 tvg-id="MCMTop.pt",MCM Top
+http://
+#EXTINF:-1 tvg-id="AfroMusicChannel.pt",Afro Music
+http://
+#EXTINF:-1 tvg-id="TraceToca.pt",Trace Toca
+http://
+#EXTINF:-1 tvg-id="Trace Brazuca.fr",Trace Brazuca
+http://
+#EXTINF:-1 tvg-id="AlmaLusa.pt",Alma Lusa
+http://
+#EXTINF:-1 tvg-id="Mezzo.pt",Mezzo
+http://
+#EXTINF:-1 tvg-id="MezzoLive.pt",MezzoLive
+http://
+#EXTINF:-1 tvg-id="RTPAcores.pt",RTP Açores
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPMadeira.pt",RTP Madeira
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ARTV.pt",ARTV
+https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
+#EXTINF:-1 tvg-id="Localvisao.pt",Localvisão
+http://
+#EXTINF:-1 tvg-id="CacaEPesca.pt",Caça e Pesca
+http://
+#EXTINF:-1 tvg-id="Caçavision.pt",Caçavision
+http://
+#EXTINF:-1 tvg-id="Caçavision.pt",Caçavision
+http://
+#EXTINF:-1 tvg-id="Canal180.pt",Canal 180
+http://
+#EXTINF:-1 tvg-id="UMEuropa.pt",UM Europa
+http://
+#EXTINF:-1 tvg-id="DOGTV.pt",DOG TV
+http://
+#EXTINF:-1 tvg-id="GloboNow.pt",Globo Now
+http://
+#EXTINF:-1 tvg-id="Record.pt",Record TV
+http://
+#EXTINF:-1 tvg-id="RecordNews.pt",Record News
+http://
+#EXTINF:-1 tvg-id="Euronews.pt",Euronews
+http://
+#EXTINF:-1 tvg-id="RTPAfrica.pt",RTP África
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPMundo.pt",RTP Mundo
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
+
+# ============================== ESPAÑA ==========================================
+#EXTINF:-1 tvg-id="LA1.es",La 1
+https://lge-lgla2.otteravision.com/lge/lgla1/lgla1.m3u8
+#EXTINF:-1 tvg-id="La2.es",La 2
+https://lge-lgla2.otteravision.com/lge/lgla2/lgla2.m3u8
+#EXTINF:-1 tvg-id="Antena3.es",Antena 3
+https://
+#EXTINF:-1 tvg-id="Cuatro.es",Cuatro
+http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
+#EXTINF:-1 tvg-id="Telecinco.es",Telecinco
+http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
+#EXTINF:-1 tvg-id="LaSexta.es",La Sexta
+http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
+#EXTINF:-1 tvg-id="LaSeptima.es",La Séptima
+https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
+#EXTINF:-1 tvg-id="Telemadrid.es",Telemadrid
+https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="LaOtra.es",La Otra
+https://
+#EXTINF:-1 tvg-id="Canal24horas",Canal 24 horas
+https://lge-lgla2.otteravision.com/lge/lg24h/lg24h.m3u8
+#EXTINF:-1 tvg-id="Neox.es",Neox
+http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
+#EXTINF:-1 tvg-id="Nova.es",Nova
+http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8
+#EXTINF:-1 tvg-id="Atreseries.es",Atreseries
+https://
+#EXTINF:-1 tvg-id="Mega.es",Mega
+http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
+#EXTINF:-1 tvg-id="FDF.es",FDF
+https://
+#EXTINF:-1 tvg-id="Divinity.es",Divinity
+http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8
+#EXTINF:-1 tvg-id="Energy.es",Energy
+http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
+#EXTINF:-1 tvg-id="BeMad.es",Be Mad
+http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8
+#EXTINF:-1 tvg-id="Squirrel.es",Squirrel
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="Squirrel2.es",Squirrel 2
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+#EXTINF:-1 tvg-id="Veo7.es",Veo7
+https://
+#EXTINF:-1 tvg-id="DMAX.es",DMAX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://90.163.85.113:8093/stream/51/index.m3u8
+#EXTINF:-1 tvg-id="DKISS.es",DKISS
+http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
+#EXTINF:-1 tvg-id="Ten.es",Ten
+http://
+#EXTINF:-1 tvg-id="Trece.es@SD",Trece
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Teledeporte.es",Teledeporte
+https://lge-lgla2.otteravision.com/lge/lgtdp/lgtdp.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es@SD",Real Madrid TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://90.163.85.113:8093/stream/26/index.m3u8
+#EXTINF:-1 tvg-id="ClanTVE,es",Clan TVE
+https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+#EXTINF:-1 tvg-id="Boing.es",Boing
+http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8
+#EXTINF:-1 tvg-id="8MadridTV.es",8Madrid TV
+http://
+
+#EXTINF:-1 tvg-id="BomCine.es",Bom Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+
+
+
+#EXTINF:-1 tvg-id="ETB1On.es@HD",ETB1 On
+https://cdn1.etbon.eus/etb1on/index.m3u8
+#EXTINF:-1 tvg-id="ETB2On.es@HD",ETB2 On
+https://cdn1.etbon.eus/etb2on/index.m3u8
+#EXTINF:-1 tvg-id="ETB1.es@SD",ETB1
+https://cdn1.etbon.eus/etb1/index.m3u8
+#EXTINF:-1 tvg-id="ETB2.es@SD",ETB2
+https://cdn1.etbon.eus/etb2/index.m3u8
+#EXTINF:-1 tvg-id="TV3CAT.es@SD",TV3CAT
+https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
+#EXTINF:-1 tvg-id="TV3.es@SD",TV3
+https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatInfo.es@SD",3CatInfo
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#EXTINF:-1 tvg-id="SX3.es@SD",SX3
+https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
+#EXTINF:-1 tvg-id="El33.es@SD",El 33
+https://directes-tv-cat.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
+#EXTINF:-1 tvg-id="El33.es@Originals",El 33 Originals
+https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
+#EXTINF:-1 tvg-id="BonDiaTV.es@SD",Bon Dia TV
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+#EXTINF:-1 tvg-id="Esport3.es@Originals",Esport3
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatPlatsbruts.es@SD",3Cat Plats bruts
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+#EXTINF:-1 tvg-id="3CatCameresdeltemps.es@SD",3Cat Càmeres del temps
+https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatExclusiu1.es@SD",3Cat Exclusiu 1
+https://directes-tv-cat.3catdirectes.cat/live-content/oca1-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatExclusiu2.es@SD",3Cat Exclusiu 2
+https://directes-tv-cat.3catdirectes.cat/live-content/oca2-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatExclusiu3.es@SD",3Cat Exclusiu 3
+https://directes-tv-cat.3catdirectes.cat/live-content/oca3-hls/master.m3u8
+#EXTINF:-1 tvg-id="CanalSurAndalucia.es@SD",Canal Sur Andalucia
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+
+#EXTINF:-1 tvg-id="TVEInternacional.pt",TVE Internacional
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
+#EXTINF:-1 tvg-id="CanalStarTVE.sv",Canal Star TVE
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#EXTINF:-1 tvg-id="Antena3Internacional.uy",Antena 3 Internacional
+http://138.59.177.78:9999/play/a08q/index.m3u8
+#EXTINF:-1 tvg-id="AtreseriesInternacional.uy",Atreseries Internacional
+http://45.5.117.57:8999/play/a0gk/index.m3u8
+#EXTINF:-1 tvg-id="Atrescine.us",Atrescine
+http://138.59.177.78:9999/play/a0fv/index.m3u8
+
+# ============================== ITALIA ==========================================
+#EXTINF:-1 tvg-id="Rai1.it",Rai 1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai2.it",Rai 2
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_due/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it",Rai 3
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Rete4.it",Rete 4
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale5.it",Canale 5
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Italia1.it",Italia 1
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="LA7.it",LA7
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TV8.it",TV8
+http://102.129.186.182:81/tv8/index.m3u8
+#EXTINF:-1 tvg-id="Nove.it",Nove
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="20Mediaset.it",20 Mediaset
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Rai4.it",Rai 4
+http://team-tv.co:81/rai4/index.m3u8
+#EXTINF:-1 tvg-id="Iris.it",Iris
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Rai5.it",Rai 5
+http://team-tv.co:81/rai5/index.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it",Rai Movie
+http://team-tv.co:81/raimovie/index.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it",Rai Premium
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
+#EXTINF:-1 tvg-id="Cielo.it",Cielo
+http://
+#EXTINF:-1 tvg-id="27Twentyseven.it",27 Twentyseven
+http://
+#EXTINF:-1 tvg-id="TV2000.it",2000
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:-1 tvg-id="La7Cinema.it",La7 Cinema
+http://102.129.186.182:81/la7d/index.m3u8
+#EXTINF:-1 tvg-id="La5.it",La 5
+http://
+#EXTINF:-1 tvg-id="RealTime.it",Real Time
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="QVC.it",QVC
+https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.it",Food Network
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="Cine34.it",Cine34
+https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Focus.it",Focus
+http://
+#EXTINF:-1 tvg-id="RTL1025.it",RTL 102.5
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.it",Discovery Channel
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="Giallo.it",Giallo
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="TopCrime.it",Top Crime
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Boing.it",Boing
+https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="K2.it",K2
+http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it",Rai Gulp
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953
+#EXTINF:-1 tvg-id="RaiYoyo.it",Rai Yoyo
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953
+#EXTINF:-1 tvg-id="Frisbee.it",Frisbee
+https://
+#EXTINF:-1 tvg-id="BoingPlus.it",Boing Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://95.141.36.9:8080/stream/181/index.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.it",Cartoonito
+https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="Super.it",Super!
+https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="RaiNews.it",Rai News 24
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_news_24/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Italia2.it",Italia 2
+http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyTG24.it",Sky TG24
+https://
+#EXTINF:-1 tvg-id="TgCom24.it",TGCOM24
+https://
+#EXTINF:-1 tvg-id="Dmax.it",DMAX
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="Italia53.it",Italia 53
+https://
+#EXTINF:-1 tvg-id="RaiStoria.it",Rai Storia
+http://team-tv.co:81/raistoria/index.m3u8
+#EXTINF:-1 tvg-id="MediasetExtra.it",Mediaset Extra
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Hgtv.it",HGTV
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="RaiScuola.it",Rai Scuola
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011
+#EXTINF:-1 tvg-id="RaiSport.it",Rai Sport
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.it",Discovery Turbo
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it",Sportitalia
+https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+#EXTINF:-1 tvg-id="ClubTV.it",ClubTV
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+#EXTINF:-1 tvg-id="DonnaTv.it",Donna TV
+https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
+#EXTINF:-1 tvg-id="IlSole24OreTV.it",IlSole24OreTV
+https://
+#EXTINF:-1 tvg-id="SuperTennis.it",SuperTennis
+https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
+#EXTINF:-1 tvg-id="AlmaTV.it",Alma TV
+https://
+#EXTINF:-1 tvg-id="Radio105.it",Radio 105
+https://
+#EXTINF:-1 tvg-id="R101tv.it",R101 TV
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
+#EXTINF:-1 tvg-id="DeejayTV.it",Deejay TV
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioItaliaTV.it",Radio Italia TVg
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
+
+
+
+#EXTINF:-1 tvg-id="CartoonNetwork.it",Cartoon Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://185.227.34.104/stream/122/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.it",Nick Jr.
+http://102.129.186.182:81/nick/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="RaiItalia.mt",Rai Italia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
+#EXTINF:-1 tvg-id="RaiWorldPremium.au",Rai World Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+# =========================== SVIZZERA (IT) ======================================
+#EXTINF:-1 tvg-id="RSILa1.it",RSI La 1
+https://
+#EXTINF:-1 tvg-id="RSILA2.it",RSI La 2
+https://
+
+# =========================== UNITED KINGDOM =======================================
+#EXTINF:-1 tvg-id="BBCOne.uk",BBC One
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCTwoEngland.uk",BBC Two
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ITV1London.uk",ITV1
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+#EXTINF:-1 tvg-id="Channel4.uk",Channel 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel5.uk",Channel 5
+https://
+#EXTINF:-1 tvg-id="ITV2.uk",ITV2
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+#EXTINF:-1 tvg-id="BBCFour.uk",BBC Four
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ITV3.uk",ITV3
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+#EXTINF:-1 tvg-id="SkyMix.uk",Sky Mix
+https://
+#EXTINF:-1 tvg-id="TLC.uk",TLC
+https://
+#EXTINF:-1 tvg-id="E4.uk",E4
+https://
+#EXTINF:-1 tvg-id="Film4.uk",Film4
+https://
+#EXTINF:-1 tvg-id="Channel4Plus1.uk",Channel 4 +1
+https://
+#EXTINF:-1 tvg-id="QVC.uk",QVC
+https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
+#EXTINF:-1 tvg-id="Quest.uk",Quest
+https://
+#EXTINF:-1 tvg-id="More4.uk",More4
+https://
+#EXTINF:-1 tvg-id="UandDave.uk",U&Dave
+https://
+#EXTINF:-1 tvg-id="UandDrama.uk",U&Drama
+https://
+#EXTINF:-1 tvg-id="5USA.uk",5USA
+https://
+#EXTINF:-1 tvg-id="TJC.uk",TJC
+https://
+#EXTINF:-1 tvg-id="BBCThree.uk",BBC Three
+https://
+#EXTINF:-1 tvg-id="UandW.uk",U&W
+https://
+#EXTINF:-1 tvg-id="ITV4.uk",ITV4
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
+#EXTINF:-1 tvg-id="UandYesterday.uk",U&Yesterday
+https://
+#EXTINF:-1 tvg-id="ITVQuiz.uk",ITV Quiz
+https://
+#EXTINF:-1 tvg-id="ITV2Plus1.uk",ITV2 +1
+https://
+#EXTINF:-1 tvg-id="E4Plus1.uk",E4 +1
+https://
+#EXTINF:-1 tvg-id="E4Extra.uk",E4 Extra
+https://
+#EXTINF:-1 tvg-id="5Star.uk",5Star
+https://
+#EXTINF:-1 tvg-id="5Drama.uk",5Drama
+https://
+#EXTINF:-1 tvg-id="GreatTV.uk",Great! TV
+https://
+#EXTINF:-1 tvg-id="ITV1LondonPlus1.uk",ITV1 +1
+https://
+#EXTINF:-1 tvg-id="SkyArts.uk",Sky Arts
+https://
+#EXTINF:-1 tvg-id="QVC2.uk",QVC2
+https://
+#EXTINF:-1 tvg-id="5Plus1.uk",5 +1
+https://
+#EXTINF:-1 tvg-id="DMAX.uk",DMAX
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+#EXTINF:-1 tvg-id="Quest Red.uk",Quest Red
+https://
+#EXTINF:-1 tvg-id="Legend.uk",Legend
+https://
+#EXTINF:-1 tvg-id="GreatAction.uk",Great! Action
+https://
+#EXTINF:-1 tvg-id="FoodNwtwork.uk",Food Network
+https://
+#EXTINF:-1 tvg-id="Really.uk",Really
+https://
+#EXTINF:-1 tvg-id="Gemporia.uk",Gemporia
+https://
+#EXTINF:-1 tvg-id="5Action.uk",5Action
+https://
+#EXTINF:-1 tvg-id="Film4Plus1.uk",Film4 +1
+https://
+#EXTINF:-1 tvg-id="Challenge.uk",Challenge
+https://
+#EXTINF:-1 tvg-id="4Seven.uk",4Seven
+https://
+#EXTINF:-1 tvg-id="GreatMystery.uk",Great! Mystery
+https://
+#EXTINF:-1 tvg-id="IdealWorld.uk",Ideal World
+https://
+#EXTINF:-1 tvg-id="ThatsTV.uk",That's TV
+https://
+#EXTINF:-1 tvg-id="UandEden.uk",U&Eden
+https://
+#EXTINF:-1 tvg-id="ITV3Plus1.uk",ITV3 +1
+https://
+#EXTINF:-1 tvg-id="ITV4Plus1.uk",ITV4 +1
+https://
+#EXTINF:-1 tvg-id="UandDramaPlus1.uk",U&Drama +1
+https://
+#EXTINF:-1 tvg-id="GreatTVPlus1.uk",Great! TV +1
+https://
+#EXTINF:-1 tvg-id="LuckyCatTV.uk",Lucky Cat TV
+https://
+#EXTINF:-1 tvg-id="Blaze.uk",Blaze
+https://live-blazessai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8
+
+#EXTINF:-1 tvg-id="ThatsTV2.uk",That's TV 2
+https://
+#EXTINF:-1 tvg-id="TBNUK.uk",TBN UK
+https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8
+#EXTINF:-1 tvg-id="TrueCrime.uk",True Crime
+https://
+#EXTINF:-1 tvg-id="TrueCrimeXtra.uk",True Crime Xtra
+https://
+#EXTINF:-1 tvg-id="LegendXtra.uk",Legend Xtra
+https://
+#EXTINF:-1 tvg-id="QuestPlus1.uk",Quest +1
+https://
+#EXTINF:-1 tvg-id="BBCNews.uk",BBC News
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCParliament.uk",BBC Parliament
+https://
+#EXTINF:-1 tvg-id="CBBC.uk",CBBC
+http://41.180.140.146:4202/bysid/6972
+#EXTINF:-1 tvg-id="CBeebies.uk",CBeebies
+https://
+#EXTINF:-1 tvg-id="CNBCEurope.uk",CNBC Europe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
+
+# ============================== OTHERS ==========================================
+#EXTINF:-1 tvg-id="MTV.us",MTV
+http://23.237.104.106:8080/USA_MTV/index.m3u8
+#EXTINF:-1 tvg-id="MTVLive.us",MTV Live
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@InternationalHD",Trace Urban International
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceUK.uk@HD",Trace UK
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceLatina.fr",Trace Latina
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceToca.fr",Trace Toca
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceCaribbean.fr",Trace Caribbean
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.br",Trace Brazuca
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/BRAZIL_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceAfrica.fr",Trace Africa
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceAyiti.fr",Trace Ayiti
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceGospel.fr",Trace Gospel
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
